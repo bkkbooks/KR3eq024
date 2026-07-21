@@ -17,7 +17,7 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3eq024_000.yaml, hash: 'sha256:e8f5007d52ac5db1398af86e2f15b777640f95db0bf246ec577c723707e44e41'}
+  - {seq: 0, filename: KR3eq024_000.yaml, hash: 'sha256:5a473936a8e2d1820970a14d9ae7645ff2a992007c80282d5073f056e50ed708'}
   - {seq: 1, filename: KR3eq024_001.yaml, hash: 'sha256:8fe66ea0fb81fb85698b5114b03375bbedafded3a3de7f8a48caadf3877b2ac5'}
   - {seq: 2, filename: KR3eq024_002.yaml, hash: 'sha256:c315268bb7a478594f51a0b71e0171968c45839dfb4d145093c568539153d40c'}
   - {seq: 3, filename: KR3eq024_003.yaml, hash: 'sha256:20dc7b073b3d7ccefe22dc60174ed0bf55d58550066aac1923fc267e1d725687'}
@@ -29,7 +29,7 @@ assets:
   - {seq: 9, filename: KR3eq024_009.yaml, hash: 'sha256:a47426a611399f3408ada4b8de75069eaddff9b02baa33c38a64dc880fdf4f96'}
   - {seq: 10, filename: KR3eq024_010.yaml, hash: 'sha256:4f70df1a56bbad73855bf039dd006fa4b450437f0fb4868d8cc969470ca9929e'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3eq024_000.markers.yaml, hash: 'sha256:4464be6b30ed18402830f1fa036c465339f21b356d8d60a6c437e08dab65afda'}
+  - {seq: 0, role: markers, filename: assets/KR3eq024_000.markers.yaml, hash: 'sha256:33e5f752ae24ddb4f685c16b9cfcc5ab67bee8c3f1639bb14684eafb22c34046'}
   - {seq: 1, role: markers, filename: assets/KR3eq024_001.markers.yaml, hash: 'sha256:c4460f05d8da9a4790017e070aa962a4b19537f1b86581ac70c8938f1db4990c'}
   - {seq: 2, role: markers, filename: assets/KR3eq024_002.markers.yaml, hash: 'sha256:00961e08709ce2701eccc47b2326f81c298ee57acc5035674742f52a3d8c9a17'}
   - {seq: 3, role: markers, filename: assets/KR3eq024_003.markers.yaml, hash: 'sha256:c56a5bf97d3fef337807b17db19f9c66e0ad0fa5734ff788e7a8c6fcf7dcb7c6'}
@@ -45,7 +45,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3eq024_jc_000-d2.h1s1
     span:
-    - front
+    - body
     - 0
     - 427
   label: 序
@@ -9881,7 +9881,7 @@ table_of_contents:
   label: 醫以救人為心
   type: section
   level: 3
-hash: sha256:05a33955209fd0ff1503be51ffab71a0279310eee5143e6587374c13476415ac
+hash: sha256:43edddad451a22e35197850b82ee3f7f8acb23df0ed607a6293c0dae1f51529d
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
